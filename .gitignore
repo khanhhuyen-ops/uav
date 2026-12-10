@@ -1,0 +1,7 @@
+/*
+!/.gitignore
+!/Tuan3/
+
+/Tuan3/.venv/
+/Tuan3/**/__pycache__/
+/Tuan3/**/*.pyc
